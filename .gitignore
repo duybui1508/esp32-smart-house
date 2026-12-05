@@ -1,0 +1,5 @@
+esp32master/secrets.h
+edge_profile/
+__pycache__/
+*.pyc
+.venv/
