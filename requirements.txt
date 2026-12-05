@@ -1,0 +1,7 @@
+requests
+SpeechRecognition
+PyAudio
+edge-tts
+gTTS
+pygame
+Unidecode
